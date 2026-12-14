@@ -18,9 +18,9 @@
 
 | Role | Hex | CSS Variable |
 |------|-----|--------------|
-| Primary | `#1E3A8A` | `--color-primary` |
+| Primary | `#00563B` | `--color-primary` |
 | On Primary | `#FFFFFF` | `--color-on-primary` |
-| Secondary | `#1E40AF` | `--color-secondary` |
+| Secondary | `#013220` | `--color-secondary` |
 | On Secondary | `#FFFFFF` | `--color-on-secondary` |
 | Accent/CTA | `#B45309` | `--color-accent` |
 | On Accent/CTA | `#FFFFFF` | `--color-on-accent` |
@@ -33,9 +33,9 @@
 | Border | `#CBD5E1` | `--color-border` |
 | Destructive | `#DC2626` | `--color-destructive` |
 | On Destructive | `#FFFFFF` | `--color-on-destructive` |
-| Ring | `#1E3A8A` | `--color-ring` |
+| Ring | `#00563B` | `--color-ring` |
 
-**Color Notes:** Authority navy + trust gold
+**Color Notes:** Authority green (`#00563B` + deep `#013220`) + trust gold. WhatsApp CTAs use the official `#25D366` with deep `#013220` text (7.2:1), never white text (1.98:1), so they stand out from the brand greens.
 
 ### Typography
 
@@ -96,8 +96,8 @@
 /* Secondary Button */
 .btn-secondary {
   background: transparent;
-  color: #1E3A8A;
-  border: 2px solid #1E3A8A;
+  color: #00563B;
+  border: 2px solid #00563B;
   padding: 12px 24px;
   border-radius: 8px;
   font-weight: 600;
@@ -136,9 +136,9 @@
 }
 
 .input:focus {
-  border-color: #1E3A8A;
+  border-color: #00563B;
   outline: none;
-  box-shadow: 0 0 0 3px #1E3A8A20;
+  box-shadow: 0 0 0 3px #00563B20;
 }
 ```
 
